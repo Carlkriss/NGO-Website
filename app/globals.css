@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Tailwind v4 theming: exposes bg-brand, text-brand, etc. */
+@theme {
+  --color-brand: #065f46;
+  --color-brand-light: #10b981;
+  --color-brand-dark: #064e3b;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0b132a;
+}
+
+
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+/* simple container utility */
+.container { max-width: 72rem; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 3s ease infinite;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Custom shadows */
+.shadow-3xl {
+  box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
+}

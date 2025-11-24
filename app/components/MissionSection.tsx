@@ -70,22 +70,8 @@ export default function MissionSection() {
             </div>
           </motion.div>
 
-          {/* Our Impact Areas */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.5, duration: 0.8 }}
-            className="text-center mb-16"
-          >
-            <h3 className="text-3xl font-bold text-gray-800 mb-6">Our Impact Areas</h3>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              We focus on creating lasting positive change in communities by addressing 
-              fundamental needs and empowering vulnerable families throughout the year.
-            </p>
-          </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          {/* <div className="grid md:grid-cols-3 gap-8">
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -127,9 +113,10 @@ export default function MissionSection() {
               <h3 className="text-2xl font-bold mb-4 text-gray-800">Community Love</h3>
               <p className="text-gray-600">Building stronger communities through acts of kindness and generosity.</p>
             </motion.div>
-          </div>
+          </div> */}
         </div>
       </Container>
+      
     </section>
   );
 }

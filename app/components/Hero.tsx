@@ -101,7 +101,7 @@ export default function Hero() {
             </motion.div>
 
             {/* Simplified Statistics */}
-            <motion.div
+            {/* <motion.div
               className="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-6 max-w-5xl mx-auto"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -127,7 +127,7 @@ export default function Hero() {
                   </div>
                 </motion.div>
               ))}
-            </motion.div>
+            </motion.div> */}
           </motion.div>
         </div>
       </Container>

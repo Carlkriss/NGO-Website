@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo1.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,18 +10,16 @@ export default function Navbar() {
 
   return (
     <header className="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-gray-200/50 shadow-sm">
-      <div className="container flex items-center justify-between h-20 py-3">
+      <div className="w-full max-w-[95%] mx-auto flex items-center justify-between h-20 py-3 px-4 lg:px-8">
         {/* Logo and Brand Name - Using regular img tag */}
         <a href="/" className="flex items-center gap-4 flex-shrink-0">
           <img 
-            src="/logo.png" 
-            alt="FissieE J Helping Hands Foundation Logo" 
-            style={{width: '50px', height: '50px', minWidth: '50px'}}
-            className="rounded-full"
+            src={logo.src} 
+            alt="FissieE J Helping Hands Foundation Logo"
+            style={{width: '50px', height: 'auto'}}
+            className=""
           />
-          <span className="font-bold text-green-700 text-xl lg:text-2xl leading-tight">
-            FissieE J Helping Hands
-          </span>
+          <span className="text-[25px] font-bold text-blue-900">FissieE-J Helping Hands <span className="text-red-600">Foundation </span></span>
         </a>
         
         {/* Desktop Navigation */}
@@ -40,10 +39,10 @@ export default function Navbar() {
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-green-700 transition-all duration-200 group-hover:w-full"></span>
           </a>
           <a 
-            href="/take-action" 
+            href="/gallery" 
             className="hover:text-green-700 transition-colors duration-200 py-2 px-1 relative group"
           >
-            Take Action
+            Gallery
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-green-700 transition-all duration-200 group-hover:w-full"></span>
           </a>
           <a 
@@ -65,6 +64,7 @@ export default function Navbar() {
         <nav className="hidden md:flex lg:hidden items-center space-x-6 text-sm font-medium">
           <a href="/who-we-are" className="hover:text-green-700 transition-colors">Who We Are</a>
           <a href="/what-we-do" className="hover:text-green-700 transition-colors">What We Do</a>
+          <a href="/gallery" className="hover:text-green-700 transition-colors">Gallery</a>
           <a href="/take-action" className="hover:text-green-700 transition-colors">Take Action</a>
           <a href="/contact" className="hover:text-green-700 transition-colors">Contact</a>
           <a 
@@ -103,6 +103,13 @@ export default function Navbar() {
               onClick={toggleMenu}
             >
               What We Do
+            </a>
+            <a 
+              href="/gallery" 
+              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-green-700 transition-colors text-base font-medium"
+              onClick={toggleMenu}
+            >
+              Gallery
             </a>
             <a 
               href="/take-action" 

@@ -30,7 +30,7 @@ export default function Hero() {
           priority
         />
         {/* Elegant black overlay for readability */}
-        <div className="absolute inset-0 bg-black/55 md:bg-black/50"></div>
+        <div className="absolute inset-0 bg-black/0 md:bg-black/0"></div>
       </div>
 
       <Container>
@@ -101,34 +101,7 @@ export default function Hero() {
             </motion.div>
 
             {/* Simplified Statistics */}
-            {/* <motion.div
-              className="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-6 max-w-5xl mx-auto"
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.8, duration: 0.8 }}
-            >
-              {[
-                { number: '15,000+', label: 'Lives Touched' },
-                { number: '50+', label: 'Communities' },
-                { number: '500+', label: 'Volunteers' },
-                { number: '7', label: 'Years Serving' }
-              ].map((stat, index) => (
-                <motion.div
-                  key={index}
-                  className="text-center bg-brand/60 backdrop-blur-sm rounded-lg md:rounded-xl p-5 md:p-6 border border-white/20"
-                  whileHover={{ scale: 1.05, y: -5 }}
-                  transition={{ duration: 0.2 }}
-                >
-                  <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-yellow-400 mb-1.5 md:mb-2">
-                    {stat.number}
-                  </div>
-                  <div className="text-xs sm:text-sm md:text-base text-white font-medium">
-                    {stat.label}
-                  </div>
-                </motion.div>
-              ))}
-            </motion.div> */}
-          </motion.div>
+           </motion.div>
         </div>
       </Container>
 

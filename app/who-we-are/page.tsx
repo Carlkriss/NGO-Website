@@ -8,13 +8,14 @@ import Container from '../components/Container';
 import SectionHeading from '../components/SectionHeading';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import founderImg from '@/assets/founder.jpg';
 
 export default function WhoWeArePage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-green-50">
       <Navbar />
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-r from-brand via-brand-light to-brand text-white">
+      <section className="py-20 bg-gradient-to-r from-blue-950 via-blue-900 to-blue-950 text-white">
         <Container>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -41,7 +42,7 @@ export default function WhoWeArePage() {
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
-              className="bg-gradient-to-br from-blue-600 to-purple-700 p-8 rounded-2xl text-white relative overflow-hidden"
+              className="bg-gradient-to-br from-blue-950 to-blue-900 p-8 rounded-2xl text-white relative overflow-hidden"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full transform translate-x-16 -translate-y-16"></div>
               <Target className="w-12 h-12 mb-6 text-yellow-300" />
@@ -56,7 +57,7 @@ export default function WhoWeArePage() {
               initial={{ opacity: 0, x: 50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
-              className="bg-gradient-to-br from-green-600 to-teal-700 p-8 rounded-2xl text-white relative overflow-hidden"
+              className="bg-gradient-to-br from-blue-900 to-blue-800 p-8 rounded-2xl text-white relative overflow-hidden"
             >
               <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/10 rounded-full transform -translate-x-16 translate-y-16"></div>
               <Heart className="w-12 h-12 mb-6 text-pink-300" />
@@ -140,9 +141,9 @@ export default function WhoWeArePage() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="text-center p-6 rounded-xl bg-gradient-to-br from-blue-50 to-green-50 hover:shadow-lg transition-shadow"
+                className="text-center p-6 rounded-xl bg-gradient-to-br from-blue-50 to-blue-100 hover:shadow-lg transition-shadow"
               >
-                <value.icon className="w-12 h-12 text-brand mx-auto mb-4" />
+                <value.icon className="w-12 h-12 text-blue-950 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-3 text-gray-800">{value.title}</h3>
                 <p className="text-gray-600">{value.description}</p>
               </motion.div>
@@ -151,34 +152,7 @@ export default function WhoWeArePage() {
         </Container>
       </section>
 
-      {/* Impact Statistics */}
-      <section className="py-20 bg-gradient-to-r from-brand via-brand-light to-brand text-white">
-        <Container>
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Our Impact by Numbers</h2>
-            <p className="text-xl text-gray-200 max-w-3xl mx-auto">Measuring the difference we've made together</p>
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12">
-            {[
-              { number: '15,000+', label: 'Lives Touched' },
-              { number: '50+', label: 'Communities Served' },
-              { number: '500+', label: 'Active Volunteers' },
-              { number: '100+', label: 'Programs Completed' }
-            ].map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.5 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="text-center"
-              >
-                <div className="text-4xl md:text-5xl font-bold text-yellow-300 mb-2">{stat.number}</div>
-                <div className="text-lg text-gray-200">{stat.label}</div>
-              </motion.div>
-            ))}
-          </div>
-        </Container>
-      </section>
+
 
       {/* Our Team Leadership */}
       <section className="py-20">
@@ -187,25 +161,19 @@ export default function WhoWeArePage() {
             title="Our Leadership Team"
             subtitle="Meet the dedicated individuals driving our mission forward"
           />
-          <div className="grid md:grid-cols-3 gap-8 mt-12 max-w-4xl mx-auto">
+          <div className="space-y-16 mt-12 max-w-8xl mx-auto">
             {[
               {
-                name: 'Fissie E. Johnson',
+                name: 'Olufisola Junaid',
                 role: 'Founder & Executive Director',
-                image: '/testimonial (1).jpg',
-                description: 'Passionate about community development with over 15 years of experience in nonprofit leadership.'
+                image: founderImg,
+                description: 'Olatofowomo Olufisola Junaid, popularly known and Fissie-J, is a dedicated humanitarian and Founder of the FissieE-J Helping Hands Foundation , bringing her passion, experience, and commitment to community development into every decision she makes. Known for her hardworking nature and exceptional leadership qualities, she has built a reputation as someone who is deeply invested in making a positive difference in the lives of others. Her calm yet strong presence on the board reflects her integrity, empathy, and unwavering focus on impact. As a well-traveled philanthropist, Olatofowomo Olufisola Junaid has engaged with diverse cultures and communities, gaining valuable insight into global social issues. Her exposure to different environments strengthens her ability to design meaningful interventions and support initiatives that uplift vulnerable groups. She uses her international experience, compassion, and professional excellence to guide the organization’s mission and ensure its projects bring real, lasting change'
               },
               {
-                name: 'Dr. Amina Hassan',
-                role: 'Program Director',
-                image: '/testimonial (7).jpg',
-                description: 'Public health expert specializing in community hygiene and sanitation programs across Nigeria.'
-              },
-              {
-                name: 'Ibrahim Musa',
-                role: 'Operations Manager',
-                image: '/testimonial (8).jpg',
-                description: 'Logistics and operations specialist ensuring efficient program delivery in rural communities.'
+                name: 'Mohammed Ripiada Faridah',
+                role: 'Head of Operations',
+                image: '/18.png',
+                description: 'Ripiada Faridah is the Head of Operations at FissieE-J Helping Hands Foundation, where she has provided strategic and operational leadership for over three years. She ensures the Foundation’s programs are delivered efficiently, ethically, and with measurable impact, strengthening service delivery to vulnerable and underserved communities. During her tenure, Ripiada has successfully led and coordinated multiple community outreaches, overseeing planning, execution, and stakeholder engagement with a strong emphasis on accountability and results. Her background in Governance, Risk, and Compliance (GRC) has been instrumental in establishing transparent systems, managing organizational risk, and reinforcing donor confidence through sound governance and sustainable operational practices. Beyond the Foundation, Ripiada is the Founder of AfricaFirstDaughter, an initiative focused on digital safety education for children, and an experienced human rights advocate supporting marginalized individuals with limited access to justice. Driven by a deep commitment to child education and social equity, she brings integrity, structure, and compassion to her leadership—positioning organizations she serves for excellence, credibility, and lasting social impact.'
               }
             ].map((member, index) => (
               <motion.div
@@ -213,20 +181,20 @@ export default function WhoWeArePage() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow"
+                className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-8 items-center bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow p-8`}
               >
-                <div className="relative h-64">
+                <div className="relative w-full lg:w-2/5 h-80 lg:h-96 flex-shrink-0">
                   <Image
                     src={member.image}
                     alt={member.name}
                     fill
-                    className="object-cover"
+                    className="object-cover rounded-xl"
                   />
                 </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-semibold text-gray-800 mb-1">{member.name}</h3>
-                  <p className="text-brand font-medium mb-3">{member.role}</p>
-                  <p className="text-gray-600">{member.description}</p>
+                <div className="flex-1">
+                  <h3 className="text-3xl font-bold text-gray-900 mb-2">{member.name}</h3>
+                  <p className="text-xl text-blue-950 font-semibold mb-6">{member.role}</p>
+                  <p className="text-gray-700 leading-relaxed text-lg">{member.description}</p>
                 </div>
               </motion.div>
             ))}
@@ -234,80 +202,10 @@ export default function WhoWeArePage() {
         </Container>
       </section>
 
-      {/* Timeline */}
-      <section className="py-20 bg-white">
-        <Container>
-          <SectionHeading 
-            title="Our Journey"
-            subtitle="Key milestones in our mission to serve communities"
-          />
-          <div className="max-w-4xl mx-auto mt-12">
-            <div className="space-y-8">
-              {[
-                {
-                  year: '2018',
-                  title: 'Foundation Established',
-                  description: 'FissieE J Helping Hands Foundation was officially registered to serve underprivileged communities in Nigeria.'
-                },
-                {
-                  year: '2019',
-                  title: 'First Major Program Launch',
-                  description: 'Launched our flagship hygiene awareness program, reaching over 1,000 families in Kano State.'
-                },
-                {
-                  year: '2020',
-                  title: 'COVID-19 Emergency Response',
-                  description: 'Pivoted to provide emergency hygiene supplies and health education during the pandemic.'
-                },
-                {
-                  year: '2021',
-                  title: 'Expansion to Multiple States',
-                  description: 'Extended our reach to serve communities across 5 states in Northern Nigeria.'
-                },
-                {
-                  year: '2022',
-                  title: 'Volunteer Network Growth',
-                  description: 'Established a network of 500+ trained volunteers across our program areas.'
-                },
-                {
-                  year: '2023',
-                  title: 'Partnership Development',
-                  description: 'Formed strategic partnerships with local governments and international organizations.'
-                },
-                {
-                  year: '2024',
-                  title: 'Digital Transformation',
-                  description: 'Launched digital platforms to better serve communities and track our impact.'
-                }
-              ].map((milestone, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, x: -50 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="flex gap-6"
-                >
-                  <div className="flex flex-col items-center">
-                    <div className="w-4 h-4 bg-brand rounded-full"></div>
-                    {index < 6 && <div className="w-0.5 h-16 bg-brand/30 mt-2"></div>}
-                  </div>
-                  <div className="flex-1 pb-8">
-                    <div className="flex items-center gap-4 mb-2">
-                      <Calendar className="w-5 h-5 text-brand" />
-                      <span className="text-brand font-semibold text-lg">{milestone.year}</span>
-                    </div>
-                    <h3 className="text-xl font-semibold text-gray-800 mb-2">{milestone.title}</h3>
-                    <p className="text-gray-600">{milestone.description}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </Container>
-      </section>
+
 
       {/* Contact Information */}
-      <section className="py-20 bg-gradient-to-br from-gray-900 via-brand-dark to-brand text-white">
+      <section className="py-20 bg-gradient-to-br from-gray-900 via-blue-950 to-blue-900 text-white">
         <Container>
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Get in Touch</h2>
@@ -344,7 +242,7 @@ export default function WhoWeArePage() {
             >
               <MapPin className="w-12 h-12 text-yellow-300 mx-auto mb-4" />
               <h3 className="text-xl font-semibold mb-2">Visit Us</h3>
-              <p className="text-gray-300">Kano, Nigeria</p>
+              <p className="text-gray-300">Abuja, Nigeria</p>
             </motion.div>
           </div>
         </Container>

@@ -47,7 +47,7 @@ export default function ContactPage() {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-r from-brand via-brand-light to-brand text-white">
+      <section className="py-20 bg-gradient-to-r from-blue-950 via-blue-900 to-blue-950 text-white">
         <Container>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -90,7 +90,7 @@ export default function ContactPage() {
               {
                 icon: MapPin,
                 title: 'Visit Us',
-                details: ['Kano, Nigeria', 'Northern Nigeria'],
+                details: ['Abuja, Nigeria', 'Northern Nigeria'],
                 color: 'from-purple-500 to-purple-600'
               },
               {
@@ -148,7 +148,7 @@ export default function ContactPage() {
                   required
                   value={formData.inquiryType}
                   onChange={handleInputChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                 >
                   <option value="general">General Information</option>
                   <option value="volunteer">Volunteer Opportunities</option>
@@ -171,7 +171,7 @@ export default function ContactPage() {
                     required
                     value={formData.firstName}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                     placeholder="Enter your first name"
                   />
                 </div>
@@ -185,7 +185,7 @@ export default function ContactPage() {
                     required
                     value={formData.lastName}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                     placeholder="Enter your last name"
                   />
                 </div>
@@ -203,7 +203,7 @@ export default function ContactPage() {
                     required
                     value={formData.email}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                     placeholder="your.email@example.com"
                   />
                 </div>
@@ -216,7 +216,7 @@ export default function ContactPage() {
                     name="phone"
                     value={formData.phone}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                     placeholder="+234 xxx xxx xxxx"
                   />
                 </div>
@@ -232,7 +232,7 @@ export default function ContactPage() {
                   name="organization"
                   value={formData.organization}
                   onChange={handleInputChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                   placeholder="Your organization name"
                 />
               </div>
@@ -248,7 +248,7 @@ export default function ContactPage() {
                   required
                   value={formData.subject}
                   onChange={handleInputChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                   placeholder="Brief subject of your message"
                 />
               </div>
@@ -264,7 +264,7 @@ export default function ContactPage() {
                   rows={6}
                   value={formData.message}
                   onChange={handleInputChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-950 focus:border-transparent"
                   placeholder="Please provide details about your inquiry..."
                 />
               </div>
@@ -274,7 +274,7 @@ export default function ContactPage() {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full bg-brand text-white py-4 rounded-lg text-lg font-semibold hover:bg-brand-dark transition-colors flex items-center justify-center gap-3"
+                className="w-full bg-blue-950 text-white py-4 rounded-lg text-lg font-semibold hover:bg-blue-900 transition-colors flex items-center justify-center gap-3"
               >
                 <Send className="w-5 h-5" />
                 Send Message
@@ -297,21 +297,15 @@ export default function ContactPage() {
                 <h3 className="text-2xl font-bold text-gray-800 mb-6">Our Service Areas</h3>
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
-                    <MapPin className="w-6 h-6 text-brand flex-shrink-0 mt-1" />
+                    <MapPin className="w-6 h-6 text-blue-950 flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold text-gray-800">Primary Location</h4>
-                      <p className="text-gray-600">Kano State, Nigeria</p>
+                      <p className="text-gray-600">Abuja</p>
+                      <p className="text-gray-600">fissie J close jahi 1</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
-                    <MapPin className="w-6 h-6 text-brand flex-shrink-0 mt-1" />
-                    <div>
-                      <h4 className="font-semibold text-gray-800">Extended Reach</h4>
-                      <p className="text-gray-600">Kaduna, Jigawa, Bauchi, and surrounding communities</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <Building className="w-6 h-6 text-brand flex-shrink-0 mt-1" />
+                    <Building className="w-6 h-6 text-blue-950 flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold text-gray-800">Program Centers</h4>
                       <p className="text-gray-600">50+ communities across Northern Nigeria</p>
@@ -319,9 +313,9 @@ export default function ContactPage() {
                   </div>
                 </div>
               </div>
-              <div className="relative h-64 md:h-auto bg-gradient-to-br from-brand/20 to-green/20 flex items-center justify-center">
+              <div className="relative h-64 md:h-auto bg-gradient-to-br from-blue-950/20 to-blue-900/20 flex items-center justify-center">
                 <div className="text-center text-gray-600">
-                  <MapPin className="w-16 h-16 mx-auto mb-4 text-brand" />
+                  <MapPin className="w-16 h-16 mx-auto mb-4 text-blue-950" />
                   <p className="text-lg font-medium">Interactive Map</p>
                   <p className="text-sm">Coming Soon</p>
                 </div>
@@ -332,7 +326,7 @@ export default function ContactPage() {
       </section>
 
       {/* Emergency Contact */}
-      <section className="py-20 bg-gradient-to-r from-brand via-brand-light to-brand text-white">
+      <section className="py-20 bg-gradient-to-r from-blue-950 via-blue-900 to-blue-950 text-white">
         <Container>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -355,7 +349,7 @@ export default function ContactPage() {
               </a>
               <a 
                 href="mailto:emergency@fissieehelping.org"
-                className="border-2 border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-brand transition-colors flex items-center justify-center gap-2"
+                className="border-2 border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-blue-950 transition-colors flex items-center justify-center gap-2"
               >
                 <Mail className="w-5 h-5" />
                 Emergency Email

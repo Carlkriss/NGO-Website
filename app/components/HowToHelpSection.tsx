@@ -12,7 +12,7 @@ export default function HowToHelpSection() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900 text-white">
+    <section className="py-20 bg-blue-950 text-white">
       <Container>
         <motion.div
           initial={{ opacity: 0, y: 50 }}

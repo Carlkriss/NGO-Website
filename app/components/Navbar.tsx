@@ -12,49 +12,50 @@ export default function Navbar() {
     <header className="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-gray-200/50 shadow-sm">
       <div className="w-full max-w-[95%] mx-auto flex items-center justify-between h-20 py-3 px-4 lg:px-8">
         {/* Logo and Brand Name - Using regular img tag */}
-        <a href="/" className="flex items-center gap-4 flex-shrink-0">
+        <a href="/" className="flex items-center gap-2 md:gap-4 flex-shrink-1 min-w-0">
           <img 
             src={logo.src} 
             alt="FissieE J Helping Hands Foundation Logo"
-            style={{width: '50px', height: 'auto'}}
-            className=""
+            className="w-10 h-auto md:w-[50px] flex-shrink-0"
           />
-          <span className="text-[25px] font-bold text-blue-900">FissieE-J Helping Hands <span className="text-red-600">Foundation </span></span>
+          <span className="text-sm md:text-xl lg:text-[25px] font-bold text-blue-900 leading-tight truncate md:whitespace-normal">
+            FissieE-J Helping Hands <span className="text-red-600">Foundation</span>
+          </span>
         </a>
         
         {/* Desktop Navigation */}
         <nav className="hidden lg:flex items-center space-x-10 text-base font-medium">
           <a 
             href="/who-we-are" 
-            className="hover:text-green-700 transition-colors duration-200 py-2 px-1 relative group"
+            className="hover:text-blue-950 transition-colors duration-200 py-2 px-1 relative group"
           >
             Who We Are
-            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-green-700 transition-all duration-200 group-hover:w-full"></span>
+            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-950 transition-all duration-200 group-hover:w-full"></span>
           </a>
           <a 
             href="/what-we-do" 
-            className="hover:text-green-700 transition-colors duration-200 py-2 px-1 relative group"
+            className="hover:text-blue-950 transition-colors duration-200 py-2 px-1 relative group"
           >
             What We Do
-            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-green-700 transition-all duration-200 group-hover:w-full"></span>
+            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-950 transition-all duration-200 group-hover:w-full"></span>
           </a>
           <a 
             href="/gallery" 
-            className="hover:text-green-700 transition-colors duration-200 py-2 px-1 relative group"
+            className="hover:text-blue-950 transition-colors duration-200 py-2 px-1 relative group"
           >
             Gallery
-            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-green-700 transition-all duration-200 group-hover:w-full"></span>
+            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-950 transition-all duration-200 group-hover:w-full"></span>
           </a>
           <a 
             href="/contact" 
-            className="hover:text-green-700 transition-colors duration-200 py-2 px-1 relative group"
+            className="hover:text-blue-950 transition-colors duration-200 py-2 px-1 relative group"
           >
             Contact Us
-            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-green-700 transition-all duration-200 group-hover:w-full"></span>
+            <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-950 transition-all duration-200 group-hover:w-full"></span>
           </a>
           <a 
             href="/donate" 
-            className="border-2 border-green-700 text-green-700 px-8 py-2.5 rounded-full hover:bg-green-700 hover:text-white transition-all duration-300 font-semibold shadow-md hover:shadow-lg transform hover:scale-105"
+            className="border-2 border-blue-950 text-blue-950 px-8 py-2.5 rounded-full hover:bg-blue-950 hover:text-white transition-all duration-300 font-semibold shadow-md hover:shadow-lg transform hover:scale-105"
           >
             Donate
           </a>
@@ -62,14 +63,14 @@ export default function Navbar() {
 
         {/* Mobile/Tablet Navigation for medium screens */}
         <nav className="hidden md:flex lg:hidden items-center space-x-6 text-sm font-medium">
-          <a href="/who-we-are" className="hover:text-green-700 transition-colors">Who We Are</a>
-          <a href="/what-we-do" className="hover:text-green-700 transition-colors">What We Do</a>
-          <a href="/gallery" className="hover:text-green-700 transition-colors">Gallery</a>
-          <a href="/take-action" className="hover:text-green-700 transition-colors">Take Action</a>
-          <a href="/contact" className="hover:text-green-700 transition-colors">Contact</a>
+          <a href="/who-we-are" className="hover:text-blue-950 transition-colors">Who We Are</a>
+          <a href="/what-we-do" className="hover:text-blue-950 transition-colors">What We Do</a>
+          <a href="/gallery" className="hover:text-blue-950 transition-colors">Gallery</a>
+          <a href="/donate" className="hover:text-blue-950 transition-colors">Donate</a>
+          <a href="/contact" className="hover:text-blue-950 transition-colors">Contact</a>
           <a 
             href="/donate" 
-            className="border-2 border-green-700 text-green-700 px-4 py-1.5 rounded-full hover:bg-green-700 hover:text-white transition-all duration-200 font-semibold text-sm"
+            className="border-2 border-blue-950 text-blue-950 px-4 py-1.5 rounded-full hover:bg-blue-950 hover:text-white transition-all duration-200 font-semibold text-sm"
           >
             Donate
           </a>
@@ -78,7 +79,7 @@ export default function Navbar() {
         {/* Mobile Menu Button */}
         <button
           onClick={toggleMenu}
-          className="md:hidden p-2 rounded-md hover:bg-gray-100 transition-colors focus:outline-none focus:ring-2 focus:ring-green-700/20"
+          className="md:hidden p-2 rounded-md hover:bg-gray-100 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-950/20"
           aria-label="Toggle navigation menu"
           aria-expanded={isOpen}
         >
@@ -92,42 +93,42 @@ export default function Navbar() {
           <nav className="container py-6 space-y-4">
             <a 
               href="/who-we-are" 
-              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-green-700 transition-colors text-base font-medium"
+              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-blue-950 transition-colors text-base font-medium"
               onClick={toggleMenu}
             >
               Who We Are
             </a>
             <a 
               href="/what-we-do" 
-              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-green-700 transition-colors text-base font-medium"
+              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-blue-950 transition-colors text-base font-medium"
               onClick={toggleMenu}
             >
               What We Do
             </a>
             <a 
               href="/gallery" 
-              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-green-700 transition-colors text-base font-medium"
+              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-blue-950 transition-colors text-base font-medium"
               onClick={toggleMenu}
             >
               Gallery
             </a>
             <a 
-              href="/take-action" 
-              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-green-700 transition-colors text-base font-medium"
+              href="/donate" 
+              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-blue-950 transition-colors text-base font-medium"
               onClick={toggleMenu}
             >
-              Take Action
+              Donate
             </a>
             <a 
               href="/contact" 
-              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-green-700 transition-colors text-base font-medium"
+              className="block py-3 px-4 rounded-lg hover:bg-gray-50 hover:text-blue-950 transition-colors text-base font-medium"
               onClick={toggleMenu}
             >
               Contact Us
             </a>
             <a 
               href="/donate" 
-              className="block py-3 px-4 bg-green-700 text-white rounded-lg text-center font-bold hover:bg-green-800 transition-colors shadow-md"
+              className="block py-3 px-4 bg-blue-950 text-white rounded-lg text-center font-bold hover:bg-blue-900 transition-colors shadow-md"
               onClick={toggleMenu}
             >
               Donate Now

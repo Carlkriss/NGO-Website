@@ -6,6 +6,7 @@ import Container from '../components/Container';
 import SectionHeading from '../components/SectionHeading';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import Image from 'next/image';
 
 export default function DonatePage() {
   return (
@@ -13,7 +14,7 @@ export default function DonatePage() {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-green-700 to-green-900 text-white">
+      <section className="py-20 bg-gradient-to-br from-blue-950 to-blue-900 text-white">
         <Container>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -35,7 +36,7 @@ export default function DonatePage() {
       {/* Donation Options */}
       <section className="py-20">
         <Container>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8">
             {/* Bank Transfer */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -43,51 +44,22 @@ export default function DonatePage() {
               viewport={{ once: true }}
               className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
             >
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6 mx-auto">
-                <CreditCard className="w-8 h-8 text-green-700" />
+              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                <CreditCard className="w-8 h-8 text-blue-950" />
               </div>
               <h3 className="text-2xl font-bold text-center mb-4">Bank Transfer</h3>
               <div className="space-y-4 text-center">
                 <p className="text-gray-600">Direct transfer to our bank account:</p>
                 <div className="bg-gray-50 p-4 rounded-lg">
-                  <p className="font-bold text-gray-800">FissieE-J Helping Hands</p>
-                  <p className="text-lg font-mono text-green-700 my-2">1234567890</p>
-                  <p className="text-sm text-gray-500">Zenith Bank</p>
+                  <p className="font-bold text-gray-800">FISSIEE-J HELPING HANDS FOUNDATION</p>
+                  <p className="text-lg font-mono text-blue-950 my-2">0854640729</p>
+                  <p className="text-sm text-gray-500">GT Bank</p>
                 </div>
                 <p className="text-sm text-gray-500">Please use your name as reference</p>
               </div>
             </motion.div>
 
-            {/* Online Payment */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="bg-white p-8 rounded-2xl shadow-lg border-2 border-green-600 relative transform md:-translate-y-4"
-            >
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-green-600 text-white px-4 py-1 rounded-full text-sm font-bold">
-                Most Popular
-              </div>
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6 mx-auto">
-                <Heart className="w-8 h-8 text-green-700" />
-              </div>
-              <h3 className="text-2xl font-bold text-center mb-4">Online Donation</h3>
-              <p className="text-gray-600 text-center mb-6">Secure payment via Paystack/Flutterwave</p>
-              <button className="w-full bg-green-700 text-white py-3 rounded-full font-bold hover:bg-green-800 transition-colors shadow-md hover:shadow-lg">
-                Donate Now
-              </button>
-              <div className="mt-6 space-y-2">
-                <div className="flex items-center gap-2 text-sm text-gray-600">
-                  <CheckCircle className="w-4 h-4 text-green-600" />
-                  <span>Secure Transaction</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-gray-600">
-                  <CheckCircle className="w-4 h-4 text-green-600" />
-                  <span>Instant Receipt</span>
-                </div>
-              </div>
-            </motion.div>
+
 
             {/* Material Support */}
             <motion.div
@@ -97,8 +69,8 @@ export default function DonatePage() {
               transition={{ delay: 0.2 }}
               className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100"
             >
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6 mx-auto">
-                <Gift className="w-8 h-8 text-green-700" />
+              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6 mx-auto">
+                <Gift className="w-8 h-8 text-blue-950" />
               </div>
               <h3 className="text-2xl font-bold text-center mb-4">Material Support</h3>
               <p className="text-gray-600 text-center mb-6">
@@ -106,7 +78,7 @@ export default function DonatePage() {
               </p>
               <a 
                 href="/contact" 
-                className="block w-full text-center border-2 border-green-700 text-green-700 py-3 rounded-full font-bold hover:bg-green-50 transition-colors"
+                className="block w-full text-center border-2 border-blue-950 text-blue-950 py-3 rounded-full font-bold hover:bg-blue-50 transition-colors"
               >
                 Contact Us
               </a>
@@ -150,8 +122,8 @@ export default function DonatePage() {
                   transition={{ delay: index * 0.1 }}
                   className="flex gap-4"
                 >
-                  <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
-                    <CheckCircle className="w-6 h-6 text-green-700" />
+                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <CheckCircle className="w-6 h-6 text-blue-950" />
                   </div>
                   <div>
                     <h4 className="text-xl font-bold text-gray-800">{item.title}</h4>
@@ -161,10 +133,12 @@ export default function DonatePage() {
               ))}
             </div>
             <div className="relative h-[400px] bg-gray-100 rounded-2xl overflow-hidden">
-              {/* Placeholder for an image showing impact */}
-              <div className="absolute inset-0 bg-gradient-to-br from-green-100 to-blue-100 flex items-center justify-center">
-                <p className="text-gray-500 font-medium">Impact Image</p>
-              </div>
+              <Image
+                src="/17.png"
+                alt="Our impact in communities"
+                fill
+                className="object-cover"
+              />
             </div>
           </div>
         </Container>

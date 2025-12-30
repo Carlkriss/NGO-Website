@@ -12,8 +12,8 @@ export default function BlogPage() {
     {
       id: 1,
       title: "Transforming Communities Through Hygiene Education",
-      excerpt: "Our latest program in Kano State has reached over 1,500 families with comprehensive hygiene education, leading to a 60% reduction in waterborne diseases.",
-      content: "In the heart of Kano State, we launched our most ambitious hygiene education program to date. Working closely with local community leaders, we established 12 education centers where families learn essential hygiene practices...",
+      excerpt: "Our latest program in Abuja has reached over 1,500 families with comprehensive hygiene education, leading to a 60% reduction in waterborne diseases.",
+      content: "In the heart of Abuja, we launched our most ambitious hygiene education program to date. Working closely with local community leaders, we established 12 education centers where families learn essential hygiene practices...",
       author: "Fatima Jibril",
       date: "2024-08-25",
       readTime: "5 min read",
